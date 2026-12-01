@@ -166,3 +166,14 @@ Steps 1–3 require GEE authentication and export GeoTIFFs to Google Drive, whic
 ## Reference
 
 > Zhao et al. (2025). *[Title]*. *Scientific Reports*, 15. [s41598-025-04025-0.pdf](s41598-025-04025-0.pdf)
+
+---
+
+## License
+
+The code in this repository (notebooks, scripts and the trained model) is released under the [MIT License](LICENSE).
+
+Third-party material is **not** covered by the MIT License and remains under its original terms:
+
+- `s41598-025-04025-0.pdf` — Zhao et al. (2025), *Scientific Reports*, © the authors, distributed under its own licence (Creative Commons Attribution 4.0).
+- Satellite data — Copernicus Sentinel-1/Sentinel-2 data (Copernicus open data licence), Landsat 8/9 and SRTM data courtesy of the U.S. Geological Survey / NASA.
